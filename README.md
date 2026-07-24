@@ -1,8 +1,32 @@
-# React + Vite
+# 📝 React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and interactive Todo Web Application built using **React.js**. This project was created as a hands-on learning project to master core React concepts, state management, and component architecture.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 💡 Key Learnings & Concepts Covered
+
+Building this application helped me gain a solid practical understanding of:
+
+* 🧩 **Component Architecture:** Structuring UI into reusable functional components.
+* ⚡ **State Management:** Using the `useState` hook to manage dynamic data and UI updates.
+* 📦 **Dynamic List Rendering:** Rendering task lists efficiently using JavaScript array methods (`map`, `filter`).
+* 🎨 **Conditional Rendering:** Dynamically toggling task completion states and styling.
+
+---
+
+## ✨ Features
+
+* ➕ **Add Tasks:** Quick and easy task creation.
+* ✅ **Mark as Done:** Toggle task completion status easily.
+* 🗑️ **Delete Tasks:** Remove completed or unwanted items from the list.
+* 📱 **Responsive UI:** Clean, simple layout for all screen sizes.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js, JavaScript (ES6+), Tailwind css
+* **Tools:** Node.js, npm, Git & GitHub
+
+---
